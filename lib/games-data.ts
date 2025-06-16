@@ -61,16 +61,6 @@ export const gamesData: Game[] = [
   },
   {
     id: "6",
-    title: "Cash Machine",
-    thumbnail: "/images/cashmachine.png",
-    type: "play",
-    url: "https://www.cashmachine777.com/",
-    description:
-      "Spin the reels on Cash Machine's premium slot games and win real prizes.",
-    category: "Casino",
-  },
-  {
-    id: "7",
     title: "Vblink",
     thumbnail: "/images/vblink.png",
     type: "play",
@@ -80,17 +70,7 @@ export const gamesData: Game[] = [
     category: "Sweepstakes",
   },
   {
-    id: "8",
-    title: "Game Room",
-    thumbnail: "/images/gameroom.png",
-    type: "play",
-    url: "https://www.gameroom777.com/",
-    description:
-      "Enter the Game Room for a complete casino gaming experience with multiple game types.",
-    category: "Casino",
-  },
-  {
-    id: "9",
+    id: "7",
     title: "Vegas Sweeps",
     thumbnail: "/images/vegas.png",
     type: "play",
@@ -100,17 +80,7 @@ export const gamesData: Game[] = [
     category: "Sweepstakes",
   },
   {
-    id: "10",
-    title: "Cash Vault",
-    thumbnail: "/images/cashvault.png",
-    type: "download",
-    url: "https://download.cashvault777.com/",
-    description:
-      "Experience the thrill of casino gaming with Cash Vault's exciting slot machines and games.",
-    category: "Casino",
-  },
-  {
-    id: "11",
+    id: "8",
     title: "Casino Royale",
     thumbnail: "/images/casinoroyale.png",
     type: "play",
@@ -120,7 +90,7 @@ export const gamesData: Game[] = [
     category: "Casino",
   },
   {
-    id: "12",
+    id: "9",
     title: "Milkyway",
     thumbnail: "/images/milkyway.png",
     type: "play",
@@ -130,7 +100,7 @@ export const gamesData: Game[] = [
     category: "Casino",
   },
   {
-    id: "13",
+    id: "10",
     title: "Ultra Panda",
     thumbnail: "/images/ultrapanda.png",
     type: "play",
@@ -140,7 +110,7 @@ export const gamesData: Game[] = [
     category: "Casino",
   },
   {
-    id: "14",
+    id: "11",
     title: "River Sweeps",
     thumbnail: "/images/riversweeps.png",
     type: "play",
@@ -148,45 +118,5 @@ export const gamesData: Game[] = [
     description:
       "Flow with River Sweeps and enjoy their collection of sweepstakes casino games.",
     category: "Sweepstakes",
-  },
-  {
-    id: "15",
-    title: "Panda Master",
-    thumbnail: "/images/pandamaster.png",
-    type: "play",
-    url: "https://pandamaster.vip:8888/",
-    description:
-      "Master the art of gaming with Panda Master's exciting fish games and slots.",
-    category: "Casino",
-  },
-  {
-    id: "16",
-    title: "E-Game",
-    thumbnail: "/images/egame.png",
-    type: "play",
-    url: "https://www.egame99.club/",
-    description:
-      "Dive into E-Game's digital casino world with modern gaming technology.",
-    category: "Casino",
-  },
-  {
-    id: "17",
-    title: "HighStakes",
-    thumbnail: "/images/highstakes.png",
-    type: "download",
-    url: "https://dl.highstakesweeps.com/",
-    description:
-      "Play for high stakes with premium sweepstakes games and big winning opportunities.",
-    category: "Sweepstakes",
-  },
-  {
-    id: "18",
-    title: "High Roller (Android)",
-    thumbnail: "/images/highroller.png",
-    type: "download",
-    url: "https://gameslist.online/HighRoller.apk",
-    description:
-      "Download the High Roller Android app for premium casino gaming on your mobile device.",
-    category: "Casino",
   },
 ];
