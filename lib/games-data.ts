@@ -1,6 +1,7 @@
 export interface Game {
   id: string;
   title: string;
+  slug: string;
   thumbnail: string;
   type: "play" | "download";
   url: string;
@@ -18,6 +19,7 @@ export const gamesData: Game[] = [
     description:
       "Unlock the Game Vault and discover a treasure trove of casino games.",
     category: "Casino",
+    slug: 'gv',
   },
   {
     id: "2",
@@ -25,9 +27,9 @@ export const gamesData: Game[] = [
     thumbnail: "/images/firekirin.png",
     type: "play",
     url: "http://start.firekirin.xyz:8580/index.html",
-    description:
-      "Experience Firekirin's immersive fish shooting games and slot machines.",
+    description: "Experience Firekirin's immersive fish shooting games and slot machines.",
     category: "Casino",
+    slug: "fk"
   },
   {
     id: "3",
@@ -38,6 +40,7 @@ export const gamesData: Game[] = [
     description:
       "Dive into Juwa's world of fish games and slot machines for endless entertainment.",
     category: "Casino",
+    slug: 'ju',
   },
   {
     id: "4",
@@ -48,6 +51,7 @@ export const gamesData: Game[] = [
     description:
       "Play Orionstars online with a variety of slot games and fish shooting games.",
     category: "Casino",
+    slug: 'os',
   },
   {
     id: "5",
@@ -58,6 +62,7 @@ export const gamesData: Game[] = [
     description:
       "Win big with Moolah's exciting casino games and progressive jackpots.",
     category: "Casino",
+    slug: 'ml',
   },
   {
     id: "6",
@@ -68,6 +73,7 @@ export const gamesData: Game[] = [
     description:
       "Enjoy Vblink's collection of sweepstakes games and slot machines online.",
     category: "Sweepstakes",
+    slug: 'vb',
   },
   {
     id: "7",
@@ -78,6 +84,7 @@ export const gamesData: Game[] = [
     description:
       "Bring Las Vegas to your device with Vegas Sweeps' authentic casino games.",
     category: "Sweepstakes",
+    slug: 'vs',
   },
   {
     id: "8",
@@ -88,6 +95,7 @@ export const gamesData: Game[] = [
     description:
       "Experience royal treatment with Casino Royale's premium gaming collection.",
     category: "Casino",
+    slug: 'cr',
   },
   {
     id: "9",
@@ -98,6 +106,7 @@ export const gamesData: Game[] = [
     description:
       "Journey through the Milkyway of gaming with exciting slots and fish games.",
     category: "Casino",
+    slug: 'mw',
   },
   {
     id: "10",
@@ -108,6 +117,7 @@ export const gamesData: Game[] = [
     description:
       "Join Ultra Panda for an ultimate gaming experience with fish shooting and slots.",
     category: "Casino",
+    slug: 'up',
   },
   {
     id: "11",
@@ -118,5 +128,6 @@ export const gamesData: Game[] = [
     description:
       "Flow with River Sweeps and enjoy their collection of sweepstakes casino games.",
     category: "Sweepstakes",
+    slug: 'rs',
   },
 ];

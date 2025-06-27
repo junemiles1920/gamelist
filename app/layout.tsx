@@ -2,6 +2,7 @@ import type React from "react";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import {Footer, Header} from "@/components/Layout";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -40,7 +41,21 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" />
         {/* <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" /> */}
       </head>
-      <body className={inter.className}>{children}</body>
+      <body className={inter.className}>
+      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-gray-50">
+        {/* Header */}
+        <Header/>
+
+        {/* Main Content */}
+        <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+          {children}
+        </main>
+
+        {/* Footer */}
+        <Footer/>
+      </div>
+
+      </body>
     </html>
   );
 }

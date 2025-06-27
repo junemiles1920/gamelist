@@ -55,6 +55,7 @@ export function GameCard({ game }: GameCardProps) {
                   alt={`${game.title} thumbnail`}
                   width={96}
                   height={96}
+                  loading='lazy'
                   className={`w-full h-full object-cover transition-all duration-300 group-hover:scale-105 ${
                     imageLoading ? "opacity-0" : "opacity-100"
                   }`}
